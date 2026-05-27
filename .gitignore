@@ -1,0 +1,36 @@
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+.vs/
+.idea/
+.vscode/
+
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+
+.DS_Store
+Thumbs.db
+
+*.tmp
+*.bak
+
+# ML-Agents output
+results/
+summaries/
+
+# Python cache
+__pycache__/
+*.pyc
+venv/
+.venv/
+.env/
